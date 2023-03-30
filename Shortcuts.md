@@ -7,12 +7,15 @@ Verify Local is up to date with main
 `git pull origin main`
 
 Create a New Branch
+
 `git checkout -b <branch-name>`
 
 Open VS Code
+
 `code .`
 
 Stage and Commit Branch
+
 `git add -A`
 
 `git commit -m “updated project README file”`
@@ -24,4 +27,5 @@ Stage and Commit Branch
 ## VS Code shortcuts
 
 Comment out line
+
 `Cmd + /`

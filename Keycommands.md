@@ -24,6 +24,10 @@ Stage and Commit Branch
 
 `git push origin <branch-name>`
 
+### Markdown
+
+[Cheatsheet](https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/markdown/lists.html)
+
 ## VS Code shortcuts
 
 Comment out line

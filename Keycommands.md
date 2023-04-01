@@ -33,3 +33,7 @@ Stage and Commit Branch
 Comment out line
 
 `Cmd + /`
+
+Edit both segments of a tag
+
+`F2`

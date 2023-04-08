@@ -30,6 +30,8 @@ Stage and Commit Branch
 
 ## VS Code shortcuts
 
+[Emmet Shortcuts](https://docs.emmet.io/cheat-sheet/)
+
 Comment out line
 
 `Cmd + /`
